@@ -41,17 +41,17 @@
       "id": "googleplay",
       "icon": "googleplay",
       "store": "Google Play",
-      "label": "Google Play",
-      "platforms": "Android phones & tablets",
-      "url": null
+      "label": "Get it on Google Play",
+      "platforms": "Android · free to start",
+      "url": "https://play.google.com/store/apps/details?id=com.sevenmages.avalon"
     },
     {
       "id": "appstore",
       "icon": "appstore",
       "store": "App Store",
-      "label": "App Store",
-      "platforms": "iPhone · iPad",
-      "url": null
+      "label": "Get it on the App Store",
+      "platforms": "iPhone · iPad · free to start",
+      "url": "https://apps.apple.com/app/avalon-legacy-edition/id6815812839"
     }
   ],
   "soundtrack": {
